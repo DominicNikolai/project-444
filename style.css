@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+* {
+  margin: 0;
+}
+
+html,
+body {
+  display: grid;
+}
+
+html {
+  background: url(assets/bg.avif) 50% / cover fixed;
+}
+html::after {
+  position: fixed;
+  z-index: 1;
+  inset: 0;
+  background: linear-gradient(#000, #0000 25% 75%, #000);
+  content: '';
+}
+
+body {
+  background: #000;
+  font: 900 clamp(5em, min(35vh, 20vw), 15em) / 1 anton, arial, sans-serif;
+  mix-blend-mode: darken;
+}
+@supports (line-height: 1cap) {
+  body {
+    line-height: 1.125cap;
+  }
+}
+
+div {
+  justify-self: center;
+  overflow: hidden;
+  position: relative;
+  margin: calc(50vh - 1lh) 0;
+  padding: 0 0.25em calc(2 * var(--n) * 1lh);
+  width: 6ch;
+  background: #000;
+  color: blue;
+  letter-spacing: 0.025em;
+  text-align: center;
+  text-transform: uppercase;
+  clip-path: inset(0);
+  isolation: isolate;
+  filter: url(#f) url(#g);
+}
+div::after {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(27.5% 1lh, #0000, olive) fixed,
+    linear-gradient(#0f0, #000) 50%/100% 2lh no-repeat fixed,
+    linear-gradient(90deg, #f00, #000);
+  background-blend-mode: normal, lighten;
+  mix-blend-mode: lighten;
+  pointer-events: none;
+  content: '';
+}
+div::selection {
+  background: #0000;
+}

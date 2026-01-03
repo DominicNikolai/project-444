@@ -47,6 +47,7 @@ div {
   isolation: isolate;
   filter: url(#f) url(#g);
 }
+
 div::after {
   position: absolute;
   inset: 0;
@@ -58,6 +59,7 @@ div::after {
   pointer-events: none;
   content: '';
 }
+
 div::selection {
   background: #0000;
 }

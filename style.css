@@ -24,6 +24,7 @@ body {
   font: 900 clamp(5em, min(35vh, 20vw), 15em) / 1 anton, arial, sans-serif;
   mix-blend-mode: darken;
 }
+
 @supports (line-height: 1cap) {
   body {
     line-height: 1.125cap;
